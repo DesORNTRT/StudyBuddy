@@ -1,0 +1,39 @@
+body {
+    background-image: url(images/background.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    font-family: "Roboto Slab", serif;
+    color: white;
+}
+
+#top_div {
+    display: flex;
+    align-items: center;    /* Keeps everything centered on the same horizontal line */
+    gap: 40px;
+}
+
+#top_div h1 {
+    font-size: 32px;        /* Slightly larger for visual hierarchy */
+    margin: 0;
+    line-height: 1;         /* Removes extra height above/below the heading font */
+    cursor: pointer;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;    /* Ensures text inside nav aligns with h1 */
+    gap: 25px;
+}
+
+.nav-links p {
+    font-size: 18px;        /* Smaller font size suitable for navigation items */
+    margin: 0;
+    line-height: 1;         /* Eliminates default paragraph vertical offsets */
+    cursor: pointer;
+}
+#book-icon {
+    font-size: 40px;        /* Icon size to match the text */
+    margin-right: 10px;     /* Space between icon and text */
+}
