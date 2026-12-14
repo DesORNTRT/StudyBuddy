@@ -37,3 +37,114 @@ body {
     font-size: 40px;        /* Icon size to match the text */
     margin-right: 10px;     /* Space between icon and text */
 }
+
+.container {
+        width: 400px;
+        height: 400px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background-color: #00003D;
+        padding: 50px 20px;
+        border-radius: 15px;
+      }
+
+.timer-container {
+        margin-bottom: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 80%;
+      }
+
+.timer-container button {
+        padding: 10px;
+        border: none;
+        border-radius: 5px;
+        box-shadow: 1px 1px 2px rgba(0, 0, 0, 1);
+        color: #ffffff;
+        font-weight: bold;
+        background-color: #004af8;
+        cursor: pointer;
+      }
+.timer-container button:hover {
+        transform: scale(1.2);
+      }
+.timer-container .active {
+        background-color: #004af8;
+      }
+
+#longbrkbtn {
+        display: none;
+      }
+.pomdoro-count {
+        margin-bottom: 20px;
+        display: none;
+        font-weight: 800;
+      }
+.function-buttons {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 80%;
+      }
+#startbtn,
+#pausebtn,
+#resetbtn {
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        box-shadow: 1px 1px 2px rgba(0, 0, 0, 1);
+        color: #ffffff;
+        font-weight: bold;
+        background-color: #f3486d;
+        cursor: pointer;
+      }
+#startbtn {
+        background-color: #008000;
+      }
+#pausebtn {
+        background-color: #db2a34;
+      }
+#resetbtn {
+        background-color: #ffa600;
+      }
+.progressbar {
+        height: 180px;
+        width: 180px;
+        background: conic-gradient(crimson 0deg, rgb(243, 72, 109) 
+        0deg);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        animation: pulse 3s infinite;
+        transition: all ease;
+        margin-bottom: 50px;
+      }
+.progrsbar-inner {
+        height: 90%;
+        width: 90%;
+        background:#03033f;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+.progressbar-number {
+        color: #ffffff;
+        font-weight: 900;
+        font-size: 2rem;
+      }
+@keyframes pulse {
+        0% {
+          transform: scale(0.97);
+        }
+        50% {
+          transform: scale(1);
+        }
+        100% {
+          transform: scale(0.97);
+        }
+      }
